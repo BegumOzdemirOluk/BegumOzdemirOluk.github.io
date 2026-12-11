@@ -44,16 +44,19 @@ My primary research interests involve applied behavioral economics and environme
   </div>
 
   <div style="margin-bottom:0.9em; line-height:1.5;">
+    <strong>Dec 2026</strong> – New draft of my paper "<a href="/files/B_OzdemirOluk_JMP.pdf"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:inherit !important; text-decoration:underline !important;">Transparency of carbon-neutral labels</a>" available.
+  </div>
+
+  <div style="margin-bottom:1.2em; line-height:1.5;">
     <strong>Oct 2026</strong> – Joined the
     <a href="https://starlab.wcfia.harvard.edu/people/begum-ozdemir-oluk"
        target="_blank"
        rel="noopener noreferrer"
        style="color:inherit !important; text-decoration:underline !important;">STAR Lab</a>
     at Harvard University as a research affiliate.
-  </div>
-
-  <div style="margin-bottom:1.2em; line-height:1.5;">
-    <strong>Sep 2026</strong> – Relocated to Boston, MA.
   </div>
 
   <details style="margin-top:0.8em;">
