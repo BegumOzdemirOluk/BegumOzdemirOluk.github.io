@@ -60,13 +60,15 @@ AEA RCT Registry
   carbon-neutral labels. Many companies label products as carbon neutral, yet these
   labels do not disclose the shares of CO<sub>2</sub> offsetting and CO<sub>2</sub> reduction underlying the
   claim. The EU has recently adopted rules to prohibit environmental claims that rely on
-  CO<sub>2</sub> offsetting, while other jurisdictions, such as the UK, have issued guidance recommending disclosure. Using a discrete choice experiment with 1,339 UK tea consumers, I compare willingness to pay for standard versus transparent carbon-neutral labels that
-  disclose the offset–reduction composition. I find no evidence that transparency increases
-  willingness to pay or that consumers prefer CO<sub>2</sub> reductions over offsets. Furthermore,
-  organic and ethical trade labels crowd out the value of the carbon-neutral claim but do
-  not change the null effect of transparency. These findings suggest that disclosure alone
-  may not be sufficient to ensure quality differentiation in carbon-neutral labeling and
-  that additional regulation may be needed.
+  CO<sub>2</sub> offsetting, while other jurisdictions, such as the UK, have issued guidance recommending disclosure.
+  In a pre-registered discrete choice experiment with 1,339 UK tea consumers, each respondent is randomly
+  assigned one version of the carbon-neutral label: a standard label or a transparent label that discloses
+  the offset–reduction composition (95/5 or 50/50). I find no evidence that transparency increases
+  willingness to pay or that a label with a higher reduction share earns a higher premium; the 95% confidence
+  intervals rule out increases of more than £0.22, about 6% of the average price. Organic and ethical trade
+  labels act as substitutes for the carbon-neutral claim but do not change the null effect of transparency.
+  These findings suggest that disclosure alone may not be sufficient to ensure quality differentiation in
+  carbon-neutral labeling and that further regulation may be needed.
 </p>
 
 </details>
