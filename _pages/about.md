@@ -44,6 +44,10 @@ My primary research interests involve applied behavioral economics and environme
   </div>
 
   <div style="margin-bottom:0.9em; line-height:1.5;">
+    <strong>Feb 2027 (upcoming)</strong> – Presenting "Transparency of carbon-neutral labels" at the AERE sessions of the Eastern Economic Association Annual Conference, New York.
+  </div>
+
+  <div style="margin-bottom:0.9em; line-height:1.5;">
     <strong>Dec 2026</strong> – New draft of my paper "<a href="/files/B_OzdemirOluk_JMP.pdf"
        target="_blank"
        rel="noopener noreferrer"
