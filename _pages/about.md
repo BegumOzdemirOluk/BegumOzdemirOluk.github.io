@@ -32,7 +32,8 @@ My primary research interests involve applied behavioral economics and environme
 
   <div style="margin-top:0.6em; color:#555; line-height:1.5;">
     Sustainability, Transparency and Accountability Research (STAR) Lab<br>
-    Harvard University, Cambridge, MA
+    Harvard University<br>
+    Cambridge, MA
   </div>
 </div>
 
