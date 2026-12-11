@@ -44,7 +44,7 @@ My primary research interests involve applied behavioral economics and environme
   </div>
 
   <div style="margin-bottom:0.9em; line-height:1.5;">
-    <strong>Feb 2027 (upcoming)</strong> – Presenting at the AERE sessions of the Eastern Economic Association Annual Conference, New York.
+    <strong>Feb 2027</strong> – Presenting at the AERE sessions of the Eastern Economic Association Annual Conference, New York.
   </div>
 
   <div style="margin-bottom:0.9em; line-height:1.5;">
