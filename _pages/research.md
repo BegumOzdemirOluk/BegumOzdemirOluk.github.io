@@ -108,7 +108,7 @@ Corporate social responsibility and the private provision of (global) public goo
 ## Ongoing Work
 
 <p>
-At the Harvard STAR Lab, I am currently working on financial decision-making and wellbeing, as part of my broader interest in firms' social responsibility practices.
+At the Harvard STAR Lab, I work on firms' social responsibility practices, currently focusing on financial decision-making and wellbeing.
 </p>
 
 <hr>
