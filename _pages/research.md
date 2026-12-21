@@ -9,21 +9,12 @@ author_profile: true
 <div style="margin-bottom:2em;">
 
 <p>
-My research examines how consumers value firms' sustainability and social responsibility practices. My dissertation work focuses on consumer demand for carbon-neutral products. More recently, I have been working on financial decision-making and wellbeing.
+Firms and governments increasingly rely on environmental labels to guide consumers toward greener products. Governments regulate environmental claims, and firms use them to market their products. Both rest on the same premise: consumers value this information and reward it with their purchases. My research tests this premise. I ask how much consumers value carbon-neutral claims, whether more detailed information changes this value, and whether it is reflected in market prices. I combine preregistered choice experiments, quasi-experimental analysis of online marketplace data, and meta-analysis of the existing literature.
 </p>
 
-<details style="margin-top:0.5em;">
-<summary style="cursor:pointer;"><strong>Dissertation Research</strong></summary>
-
-<p style="font-size:0.95em; line-height:1.45; margin-top:0.6em;">
-Firms and governments increasingly rely on environmental labels to guide consumers toward greener products. Governments regulate environmental claims, and firms use them to market their products. Both rest on the same premise: consumers value this information and reward it with their purchases. My research tests this premise. I ask how much consumers value carbon-neutral claims, whether more detailed information changes this value, and whether it is reflected in market prices. I combine preregistered choice experiments, quasi-experimental analysis of online marketplace data, and meta-analysis of existing literature.
-</p>
-
-<p style="font-size:0.95em; line-height:1.45;">
+<p>
 My findings point to a gap between consumers' stated and revealed preferences for carbon neutrality. Stated preferences imply a positive price premium, but market prices show none. I also find no evidence that more detailed disclosure about how carbon neutrality is achieved increases stated willingness to pay.
 </p>
-
-</details>
 
 </div>
 
@@ -117,7 +108,7 @@ Corporate social responsibility and the private provision of (global) public goo
 ## Ongoing Work
 
 <p>
-At the Harvard STAR Lab, I am currently working on financial decision-making and wellbeing.
+At the Harvard STAR Lab, I am currently working on financial decision-making and wellbeing, as part of my broader interest in firms' social responsibility practices.
 </p>
 
 <hr>
@@ -128,7 +119,6 @@ At the Harvard STAR Lab, I am currently working on financial decision-making and
 Neyapti, B., &amp; Özdemir Oluk, B. (2021).
 <a href="https://www.sciencedirect.com/science/article/pii/S0939362521000571" target="_blank"
 style="color:#1a4fb3 !important; text-decoration:none !important; border-bottom:none !important; box-shadow:none !important; font-weight:normal !important;">
-Fiscal transfers in Turkey: Do politics matter?
-</a>.
+Fiscal transfers in Turkey: Do politics matter?</a>.
 <em>Economic Systems</em> 45(3), 100909.
 </p>
