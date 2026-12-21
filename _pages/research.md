@@ -110,6 +110,14 @@ Corporate social responsibility and the private provision of (global) public goo
 
 <hr>
 
+## Ongoing Work
+
+<p>
+At the Harvard STAR Lab, I work on consumer financial decision-making and wellbeing.
+</p>
+
+<hr>
+
 ## Publications Prior to Doctoral Studies
 
 <p>
