@@ -9,11 +9,11 @@ author_profile: true
 <div style="margin-bottom:2em;">
 
 <p>
-My research examines how consumers value firms' sustainability and social responsibility practices, using quasi-experimental methods and choice experiments. My dissertation work focuses on consumer demand for carbon-neutral products; more recently, I have been working on financial decision-making and wellbeing.
+My research examines how consumers value firms' sustainability and social responsibility practices. My dissertation work focuses on consumer demand for carbon-neutral products. More recently, I have been working on financial decision-making and wellbeing.
 </p>
 
 <details style="margin-top:0.5em;">
-<summary style="cursor:pointer;"><strong>Summary</strong></summary>
+<summary style="cursor:pointer;"><strong>Dissertation Research</strong></summary>
 
 <p style="font-size:0.95em; line-height:1.45; margin-top:0.6em;">
 Firms and governments increasingly rely on environmental labels to guide consumers toward greener products. Governments regulate environmental claims, and firms use them to market their products. Both rest on the same premise: consumers value this information and reward it with their purchases. My research tests this premise. I ask how much consumers value carbon-neutral claims, whether more detailed information changes this value, and whether it is reflected in market prices. I combine preregistered choice experiments, quasi-experimental analysis of online marketplace data, and meta-analysis of existing literature.
@@ -117,7 +117,7 @@ Corporate social responsibility and the private provision of (global) public goo
 ## Ongoing Work
 
 <p>
-Financial decision-making and wellbeing.
+At the Harvard STAR Lab, I am currently working on financial decision-making and wellbeing.
 </p>
 
 <hr>
