@@ -9,7 +9,7 @@ author_profile: true
 <div style="margin-bottom:2em;">
 
 <p>
-I study how consumers respond to firms' sustainability and social responsibility practices, using stated preference surveys and quasi-experimental methods. My dissertation work examines consumer demand for carbon-neutral products; more recently, I have been working on financial decision-making and wellbeing.
+My research examines how consumers value firms' sustainability and social responsibility practices, using quasi-experimental methods and choice experiments. My dissertation work focuses on consumer demand for carbon-neutral products; more recently, I have been working on financial decision-making and wellbeing.
 </p>
 
 <details style="margin-top:0.5em;">
