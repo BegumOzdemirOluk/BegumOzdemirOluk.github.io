@@ -8,6 +8,10 @@ author_profile: true
 
 <div style="margin-bottom:2em;">
 
+<p>
+I study how consumers respond to firms' sustainability and social responsibility practices. My dissertation work examines consumer demand for carbon-neutral products; more recently, I have been working on financial decision-making and wellbeing.
+</p>
+
 <details style="margin-top:0.5em;">
 <summary style="cursor:pointer;"><strong>Summary</strong></summary>
 
@@ -113,7 +117,7 @@ Corporate social responsibility and the private provision of (global) public goo
 ## Ongoing Work
 
 <p>
-More recently, I have been working on financial decision-making and wellbeing.
+Financial decision-making and wellbeing.
 </p>
 
 <hr>
