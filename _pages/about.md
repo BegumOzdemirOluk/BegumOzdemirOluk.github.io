@@ -16,7 +16,7 @@ I completed my doctoral studies in economics and finance at the University of St
 </p>
 
 <p style="font-size:1.05em; line-height:1.6; margin-bottom:1.2em;">
-My research interests are in environmental economics and applied behavioral economics. I study how consumers respond to firms' sustainability and socially responsible practices.
+My research is in environmental and behavioral economics. I study how consumers respond to firms' sustainability and socially responsible practices.
 </p>
 
 
