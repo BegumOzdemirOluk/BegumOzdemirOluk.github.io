@@ -13,7 +13,11 @@ Firms and governments increasingly rely on environmental labels to guide consume
 </p>
 
 <p>
-My findings point to a gap between consumers' stated and revealed preferences for carbon neutrality. Stated preferences imply a positive price premium, but market prices show none. I also find no evidence that more detailed disclosure about how carbon neutrality is achieved increases stated willingness to pay. As a research affiliate at the STAR Lab, I work on how firms can support their customers' financial wellbeing, using insights from behavioral economics.
+My findings point to a gap between consumers' stated and revealed preferences for carbon neutrality. Stated preferences imply a positive price premium, but market prices show none. I also find no evidence that more detailed disclosure about how carbon neutrality is achieved increases stated willingness to pay.
+</p>
+
+<p>
+More recently, as a research affiliate at the STAR Lab, I have been studying firms' social responsibility toward their customers: how firms can support customers' financial wellbeing, using insights from behavioral economics.
 </p>
 
 </div>
