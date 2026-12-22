@@ -11,12 +11,11 @@ redirect_from:
 <div style="margin-top:0.5em;">
 
 <p style="font-size:1.05em; line-height:1.6; margin-bottom:1.2em;">
-I completed my doctoral studies in economics and finance at the University of St. Gallen
-(<a href="https://www.unisg.ch/en/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">HSG</a>), <a href="https://www.linkedin.com/posts/begum-ozdemir-oluk-636b6799_i-am-happy-to-share-that-i-have-successfully-ugcPost-7443694344034902016-oFSE/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a1a2e;">defending</a> my dissertation in March 2026. I am a research affiliate at the <a href="https://starlab.wcfia.harvard.edu/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">STAR Lab</a>, <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">Harvard University</a>.
+I am an applied behavioral and environmental economist and a research affiliate at the <a href="https://starlab.wcfia.harvard.edu/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">STAR Lab</a> at <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">Harvard University</a>. I <a href="https://www.linkedin.com/posts/begum-ozdemir-oluk-636b6799_i-am-happy-to-share-that-i-have-successfully-ugcPost-7443694344034902016-oFSE/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a1a2e;">received</a> my PhD in Economics and Finance from the University of St. Gallen (<a href="https://www.unisg.ch/en/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:#1a73e8;">HSG</a>) in 2026.
 </p>
 
 <p style="font-size:1.05em; line-height:1.6; margin-bottom:1.2em;">
-My research interests are in applied behavioral economics and environmental economics. I study how consumers value firms' sustainability and social responsibility practices, using quasi-experimental methods and choice experiments.
+I study how consumers value firms' sustainability and social responsibility practices, using quasi-experimental methods and choice experiments.
 </p>
 
 
