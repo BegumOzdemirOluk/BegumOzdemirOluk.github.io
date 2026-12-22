@@ -13,7 +13,7 @@ Firms and governments increasingly rely on environmental labels to guide consume
 </p>
 
 <p>
-My findings point to a gap between consumers' stated and revealed preferences for carbon neutrality. Stated preferences imply a positive price premium, but market prices show none. I also find no evidence that more detailed disclosure about how carbon neutrality is achieved increases stated willingness to pay.
+My findings point to a gap between consumers' stated and revealed preferences for carbon neutrality. Stated preferences imply a positive price premium, but market prices show none. I also find no evidence that more detailed disclosure about how carbon neutrality is achieved increases stated willingness to pay. As a research affiliate at the STAR Lab, I work on how firms can support their customers' financial wellbeing, using insights from behavioral economics.
 </p>
 
 </div>
@@ -27,7 +27,7 @@ My findings point to a gap between consumers' stated and revealed preferences fo
 <span style="font-size:1.15em; color:#1a4fb3; font-weight:600;">
 Transparency of carbon-neutral labels: evidence from a choice experiment
 </span>  
-(job market paper) — <span style="color:#666; font-weight:600;">Revise and Resubmit at <em>Environmental and Resource Economics (ERE)</em></span>   
+(job market paper) — <span style="color:#666; font-weight:600;">Revised and resubmitted, <em>Environmental and Resource Economics (ERE)</em></span>   
 <br>
 
 <span style="font-size:0.85em; color:#666;">
@@ -102,14 +102,6 @@ Corporate social responsibility and the private provision of (global) public goo
 </details>
 
 </div>
-
-<hr>
-
-## Ongoing Work
-
-<p>
-At the Harvard STAR Lab, I work on firms' social responsibility practices, currently focusing on financial decision-making and wellbeing.
-</p>
 
 <hr>
 
