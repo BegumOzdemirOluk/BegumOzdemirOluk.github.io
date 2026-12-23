@@ -1,0 +1,9 @@
+{%- assign p = include.paper -%}
+<div class="paper" id="{{ p.id }}">
+<h3 class="paper__title">{{ p.title }}</h3>
+{% if p.note %}<div>{{ p.note }}</div>{% endif %}
+{% if p.coauthors %}<div>with {{ p.coauthors }}</div>{% endif %}
+<div>{% if p.status %}{{ p.status }}, {% endif %}<span class="journal">{{ p.journal }}</span>{% if p.details %} {{ p.details }}{% endif %}</div>
+<div class="paper__links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.name }}</a>{% endfor %}</div>
+{% if p.abstract %}<details class="abstract"><summary>Abstract</summary><p>{{ p.abstract }}</p></details>{% endif %}
+</div>
