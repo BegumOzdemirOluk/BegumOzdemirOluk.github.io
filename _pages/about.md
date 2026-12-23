@@ -9,7 +9,7 @@ redirect_from:
 ---
 {% assign jmp = site.data.papers.working_papers | where: "id", "transparency" | first %}{% assign ssrn = jmp.links | where: "name", "SSRN" | first %}
 
-<p>I am an applied behavioral and environmental economist and a research affiliate at the <a href="https://starlab.wcfia.harvard.edu/" target="_blank" rel="noopener noreferrer">STAR Lab</a> at <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer">Harvard University</a>. I <a class="plain" href="https://www.linkedin.com/posts/begum-ozdemir-oluk-636b6799_i-am-happy-to-share-that-i-have-successfully-ugcPost-7443694344034902016-oFSE/" target="_blank" rel="noopener noreferrer">received</a> my PhD in Economics and Finance from the University of St. Gallen (<a href="https://www.unisg.ch/en/" target="_blank" rel="noopener noreferrer">HSG</a>) in 2026.</p>
+<p>I am an applied behavioral and environmental economist and a research affiliate at the <a href="https://starlab.wcfia.harvard.edu/" target="_blank" rel="noopener noreferrer">STAR Lab</a> at <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer">Harvard University</a>. I <a class="black" href="https://www.linkedin.com/posts/begum-ozdemir-oluk-636b6799_i-am-happy-to-share-that-i-have-successfully-ugcPost-7443694344034902016-oFSE/" target="_blank" rel="noopener noreferrer">received</a> my PhD in Economics and Finance from the University of St. Gallen (<a href="https://www.unisg.ch/en/" target="_blank" rel="noopener noreferrer">HSG</a>) in 2026.</p>
 
 <p>I study how consumers value firms' sustainability and social responsibility practices, using quasi-experimental methods and choice experiments.</p>
 
