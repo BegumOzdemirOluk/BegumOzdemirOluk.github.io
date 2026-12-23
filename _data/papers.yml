@@ -1,5 +1,6 @@
 # Papers shown on the Home page and the Research page.
 # Change a status here once, and both pages change.
+# home_link: which of the links opens when the title is clicked on the Home page.
 
 working_papers:
   - id: transparency
@@ -7,6 +8,7 @@ working_papers:
     note: "Job market paper"
     status: "Revised and resubmitted"
     journal: "Environmental and Resource Economics"
+    home_link: "SSRN"
     links:
       - name: "SSRN"
         url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6251758"
@@ -22,6 +24,7 @@ working_papers:
     coauthors: "Stefano Carattini, Fabian Dvorak, and Ivana Logar"
     status: "Revise and Resubmit (second round)"
     journal: "Journal of Environmental Economics and Management"
+    home_link: "CESifo WP12232"
     links:
       - name: "CEPR DP20843"
         url: "https://cepr.org/publications/dp20843"
