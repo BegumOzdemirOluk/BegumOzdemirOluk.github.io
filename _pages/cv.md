@@ -1,16 +1,22 @@
 ---
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
-**Graduate Teaching Assistant**
-<br>
-* Spring 2020, Advanced Microeconomic Theory (ECON 5340, University of North Texas)<br>
-* Fall 2019, Intermediate Microeconomics (ECON 3550, University of North Texas)<br>
-* Spring 2018, Macroeconomic Theory II (ECON 206, Bilkent University)<br> 
-* Fall 2017, History of Economic Thought (ECON 363, Bilkent University)<br> 
-* Spring 2017, Monetary Economics (ECON 322, Bilkent University)<br> 
-* Fall 2016, Econometrics (ECON 301, Bilkent University)
+<h2>University of North Texas</h2>
+<p class="role">Graduate Teaching Assistant</p>
+<dl class="dated dated--teaching">
+<dt>Spring 2020</dt><dd>Advanced Microeconomic Theory (ECON&nbsp;5340)</dd>
+<dt>Fall 2019</dt><dd>Intermediate Microeconomics (ECON&nbsp;3550)</dd>
+</dl>
+
+<h2>Bilkent University</h2>
+<p class="role">Graduate Teaching Assistant</p>
+<dl class="dated dated--teaching">
+<dt>Spring 2018</dt><dd>Macroeconomic Theory II (ECON&nbsp;206)</dd>
+<dt>Fall 2017</dt><dd>History of Economic Thought (ECON&nbsp;363)</dd>
+<dt>Spring 2017</dt><dd>Monetary Economics (ECON&nbsp;322)</dd>
+<dt>Fall 2016</dt><dd>Econometrics (ECON&nbsp;301)</dd>
+</dl>
